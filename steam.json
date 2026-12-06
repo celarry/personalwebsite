@@ -1,0 +1,73 @@
+{
+ "updated": "2026-12-06T16:20:10.387Z",
+ "steam": {
+  "online": false,
+  "playing": null,
+  "games": [
+   {
+    "appid": 2651280,
+    "name": "Marvel's Spider-Man 2",
+    "minutes2w": 1016,
+    "minutesTotal": 1016,
+    "lastPlayed": 1796570131,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg"
+   },
+   {
+    "appid": 1422450,
+    "name": "Deadlock",
+    "minutes2w": 1300,
+    "minutesTotal": 6609,
+    "lastPlayed": 1796564748,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/header.jpg"
+   },
+   {
+    "appid": 2483190,
+    "name": "Forza Horizon 6",
+    "minutes2w": 141,
+    "minutesTotal": 6794,
+    "lastPlayed": 1796400832,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/header.jpg"
+   },
+   {
+    "appid": 2561580,
+    "name": "Horizon Zero Dawn™ Remastered",
+    "minutes2w": 399,
+    "minutesTotal": 399,
+    "lastPlayed": 1796305782,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561580/header.jpg"
+   },
+   {
+    "appid": 1332010,
+    "name": "Stray",
+    "minutes2w": 71,
+    "minutesTotal": 71,
+    "lastPlayed": 1795836892,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/header.jpg"
+   },
+   {
+    "appid": 3240220,
+    "name": "Grand Theft Auto V Enhanced",
+    "minutes2w": 90,
+    "minutesTotal": 2136,
+    "lastPlayed": 1795785302,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg"
+   },
+   {
+    "appid": 1290000,
+    "name": "PowerWash Simulator",
+    "minutes2w": 42,
+    "minutesTotal": 310,
+    "lastPlayed": 1795781855,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/header.jpg"
+   },
+   {
+    "appid": 2868840,
+    "name": "Slay the Spire 2",
+    "minutes2w": 6,
+    "minutesTotal": 12617,
+    "lastPlayed": 1795403312,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg"
+   }
+  ]
+ }
+}
