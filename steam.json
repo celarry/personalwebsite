@@ -1,0 +1,57 @@
+{
+ "updated": "2026-12-12T19:10:09.622Z",
+ "steam": {
+  "online": false,
+  "playing": null,
+  "games": [
+   {
+    "appid": 2483190,
+    "name": "Forza Horizon 6",
+    "minutes2w": 126,
+    "minutesTotal": 6857,
+    "lastPlayed": 1797093181,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/header.jpg"
+   },
+   {
+    "appid": 1422450,
+    "name": "Deadlock",
+    "minutes2w": 1876,
+    "minutesTotal": 7491,
+    "lastPlayed": 1797090799,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/header.jpg"
+   },
+   {
+    "appid": 1364780,
+    "name": "Street Fighter™ 6",
+    "minutes2w": 63,
+    "minutesTotal": 44070,
+    "lastPlayed": 1796917772,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg"
+   },
+   {
+    "appid": 2868840,
+    "name": "Slay the Spire 2",
+    "minutes2w": 21,
+    "minutesTotal": 12638,
+    "lastPlayed": 1796656836,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg"
+   },
+   {
+    "appid": 2651280,
+    "name": "Marvel's Spider-Man 2",
+    "minutes2w": 1091,
+    "minutesTotal": 1091,
+    "lastPlayed": 1796654211,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg"
+   },
+   {
+    "appid": 2561580,
+    "name": "Horizon Zero Dawn™ Remastered",
+    "minutes2w": 229,
+    "minutesTotal": 399,
+    "lastPlayed": 1796305782,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2561580/header.jpg"
+   }
+  ]
+ }
+}
