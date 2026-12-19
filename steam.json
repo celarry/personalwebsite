@@ -1,0 +1,69 @@
+{
+ "updated": "2026-12-19T15:10:12.865Z",
+ "steam": {
+  "online": true,
+  "playing": {
+   "appid": 1422450,
+   "name": "Deadlock",
+   "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/header.jpg"
+  },
+  "games": [
+   {
+    "appid": 1422450,
+    "name": "Deadlock",
+    "minutes2w": 2259,
+    "minutesTotal": 8741,
+    "lastPlayed": 1797692194,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/header.jpg"
+   },
+   {
+    "appid": 2483190,
+    "name": "Forza Horizon 6",
+    "minutes2w": 116,
+    "minutesTotal": 6911,
+    "lastPlayed": 1797690387,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/header.jpg"
+   },
+   {
+    "appid": 433340,
+    "name": "Slime Rancher",
+    "minutes2w": 451,
+    "minutesTotal": 451,
+    "lastPlayed": 1797689735,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg"
+   },
+   {
+    "appid": 105600,
+    "name": "Terraria",
+    "minutes2w": 5,
+    "minutesTotal": 5,
+    "lastPlayed": 1797387010,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg"
+   },
+   {
+    "appid": 1364780,
+    "name": "Street Fighter™ 6",
+    "minutes2w": 63,
+    "minutesTotal": 44070,
+    "lastPlayed": 1796917772,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg"
+   },
+   {
+    "appid": 2868840,
+    "name": "Slay the Spire 2",
+    "minutes2w": 21,
+    "minutesTotal": 12638,
+    "lastPlayed": 1796656836,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg"
+   },
+   {
+    "appid": 2651280,
+    "name": "Marvel's Spider-Man 2",
+    "minutes2w": 682,
+    "minutesTotal": 1091,
+    "lastPlayed": 1796654211,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg"
+   }
+  ]
+ }
+}
