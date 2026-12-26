@@ -1,0 +1,65 @@
+{
+ "updated": "2026-12-26T18:20:13.639Z",
+ "steam": {
+  "online": false,
+  "playing": null,
+  "games": [
+   {
+    "appid": 1422450,
+    "name": "Deadlock",
+    "minutes2w": 1784,
+    "minutesTotal": 9276,
+    "lastPlayed": 1797965770,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/header.jpg"
+   },
+   {
+    "appid": 582160,
+    "name": "Assassin's Creed Origins",
+    "minutes2w": 57,
+    "minutesTotal": 57,
+    "lastPlayed": 1797956583,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/header.jpg"
+   },
+   {
+    "appid": 4656000,
+    "name": "BOMBANANA!",
+    "minutes2w": 80,
+    "minutesTotal": 80,
+    "lastPlayed": 1797950486,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/header.jpg"
+   },
+   {
+    "appid": 433340,
+    "name": "Slime Rancher",
+    "minutes2w": 474,
+    "minutesTotal": 474,
+    "lastPlayed": 1797780008,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg"
+   },
+   {
+    "appid": 2483190,
+    "name": "Forza Horizon 6",
+    "minutes2w": 157,
+    "minutesTotal": 7014,
+    "lastPlayed": 1797750887,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/header.jpg"
+   },
+   {
+    "appid": 1364780,
+    "name": "Street Fighter™ 6",
+    "minutes2w": 22,
+    "minutesTotal": 44093,
+    "lastPlayed": 1797695026,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg"
+   },
+   {
+    "appid": 105600,
+    "name": "Terraria",
+    "minutes2w": 5,
+    "minutesTotal": 5,
+    "lastPlayed": 1797387010,
+    "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg"
+   }
+  ]
+ }
+}
